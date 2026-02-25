@@ -1,6 +1,16 @@
 function Cv_form() {
   return (
-    <h1>i am in the cv form</h1>
+    <div class="cv_form">
+      <form action="#">
+        <label htmlFor="name">Name:</label>
+        <input type="text" id="name" name="name"/><br />
+        <label for="address">Address:</label>
+        <input type="text" id="address" name="address" /><br />
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email"/>
+      </form>
+    </div>
+    
   )
 }
 

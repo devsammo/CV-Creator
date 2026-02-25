@@ -1,6 +1,13 @@
 function Cv_display() {
   return(
-    <h1>i am in the cv display</h1>
+    <div class="cv_display">
+      <h1>i am in the cv display</h1>
+      <p>Name:</p>
+      <p>Address:</p>
+      <p>Email:</p>
+      <p>Phone:</p>
+    </div>
+    
   )
 }
 

@@ -1,8 +1,13 @@
 import './App.css'
+import Cv_form from './components/Cv_form';
+import Cv_display from './components/Cv_display';
 
 function App() {
   return (
-    <h1>cv application</h1>
+    <>
+      <Cv_form />
+      <Cv_display />
+    </>
   )
 }
 
