@@ -1,3 +1,5 @@
+import '../component_styles/cv_display_styles.css'
+
 function Cv_display() {
   return(
     <div class="cv_display">
@@ -6,7 +8,6 @@ function Cv_display() {
       <p>Email:</p>
       <p>Phone:</p>
     </div>
-    
   )
 }
 

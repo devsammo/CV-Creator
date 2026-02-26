@@ -1,9 +1,28 @@
+nav {
+  background-color: lightsteelblue;
+}
+
 ul {
   display: flex;
   justify-content: center;
+  align-items: first baseline;
 }
 
 li {
   list-style: none;
-  margin-left: 1vw;
+  margin: 0vh 1vw;
+}
+
+a {
+  font-size: 1.4rem;
+  text-decoration: none;
+  color: black;
+}
+
+button {
+  background-color: lightsteelblue;
+  color: black;
+  border-radius: 4px;
+  border: 0;
+  font-size: 1rem;
 }
