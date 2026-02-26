@@ -1,7 +1,34 @@
-.cv_form {
-  margin: 2%;
-}
-
 fieldset {
   border: none;
+}
+
+legend {
+  font-size: 1.2rem;
+  text-decoration: underline;
+  padding: 2vh 1vw;
+}
+
+input {
+  background-color: aliceblue;
+  color: black;
+}
+
+.cv_form {
+  margin: 5vw 20vh;
+  border: 1px solid black;
+  border-radius: 6px;
+  background-color: lightsteelblue;
+}
+
+.form-personal, .form-experience, .form-education {
+  display: grid;
+  grid-template-columns: auto auto;
+}
+
+.form-start-col-1 {
+  grid-column-start: 1;
+}
+
+.form-start-col-2 {
+  grid-column-start: 2;
 }

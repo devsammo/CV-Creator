@@ -2,13 +2,15 @@ import './App.css'
 import Cv_form from './components/Cv_form';
 import Cv_display from './components/Cv_display';
 import Navbar from './components/Navbar';
+import React from "react";
 
 function App() {
+  const [showEdit, setShowEdit] = React.useState(true);
+  const viewOnClick = () => setShowEdit(!showEdit);
   return (
     <>
-      <Navbar />
-      <Cv_form />
-      <Cv_display />
+      <Navbar handleClick={viewOnClick}/>
+      { showEdit ? <Cv_form /> : <Cv_display /> }
     </>
   )
 }
