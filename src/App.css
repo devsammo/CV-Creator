@@ -1,6 +1,6 @@
 #root {
   max-width: 1280px;
   margin: 0 auto;
-  display: grid;
-  grid-template-columns: 50vw 50vw;
+  display: flex;
+  flex-direction: column;
 }

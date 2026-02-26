@@ -1,3 +1,7 @@
 .cv_form {
   margin: 2%;
 }
+
+fieldset {
+  border: none;
+}
