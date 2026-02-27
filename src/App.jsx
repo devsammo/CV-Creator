@@ -6,10 +6,15 @@ import React from "react";
 
 function App() {
   const [showEdit, setShowEdit] = React.useState(true);
-  const viewOnClick = () => setShowEdit(!showEdit);
+  const viewOnClick = () => {
+    setShowEdit(false);
+  }
+  const editOnClick = () => {
+    setShowEdit(true);
+  }
   return (
     <>
-      <Navbar handleClick={viewOnClick}/>
+      <Navbar handleEditClick={editOnClick} handleViewClick={viewOnClick}/>
       { showEdit ? <Cv_form /> : <Cv_display /> }
     </>
   )
