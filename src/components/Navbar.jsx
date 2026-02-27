@@ -5,8 +5,8 @@ function Navbar({ handleEditClick, handleViewClick }) {
     <nav>
       <ul>
         <li><a href="">CV Creator</a></li>
-        <li><button onClick={ handleEditClick } class='pointer'>Edit</button></li>
-        <li><button onClick={ handleViewClick } class='pointer'>View</button></li>
+        <li><button onClick={ handleEditClick } className='pointer'>Edit</button></li>
+        <li><button onClick={ handleViewClick } className='pointer'>View</button></li>
       </ul>
     </nav>
   )

@@ -1,6 +1,6 @@
 import '../component_styles/cv_form_styles.css'
 
-function Cv_form() {
+function Cv_form({name, setName}) {
   return (
     <div class="cv_form">
       <form action="">
@@ -8,10 +8,10 @@ function Cv_form() {
           <legend>Personal</legend>
           <div class="form-personal">
             <label htmlFor="name">Name:</label>
-            <input type="text" id="name" name="name" class="form-start-col-2"/><br />
-            <label for="address" class="form-start-col-1">Address:</label>
+            <input type="text" id="name" name="name" class="form-start-col-2" value={name} onChange={(event) => setName(event.target.value)}/><br />
+            <label htmlFor="address" class="form-start-col-1">Address:</label>
             <input type="text" id="address" name="address" class="form-start-col-2"/><br />
-            <label for="email" class="form-start-col-1">Email:</label>
+            <label htmlFor="email" class="form-start-col-1">Email:</label>
             <input type="email" id="email" name="email" class="form-start-col-2"/><br />
             <label htmlFor="phone" class="form-start-col-1">Phone:</label>
             <input type="number" id="phone" name="phone" class="form-start-col-2"/><br />

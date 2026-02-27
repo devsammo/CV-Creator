@@ -12,10 +12,13 @@ function App() {
   const editOnClick = () => {
     setShowEdit(true);
   }
+
+  const [name, setName] = React.useState("");
+
   return (
     <>
       <Navbar handleEditClick={editOnClick} handleViewClick={viewOnClick}/>
-      { showEdit ? <Cv_form /> : <Cv_display /> }
+      { showEdit ? <Cv_form name={name} setName={setName}/> : <Cv_display name={name} /> }
     </>
   )
 }
