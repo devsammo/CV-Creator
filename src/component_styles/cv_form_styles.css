@@ -20,7 +20,7 @@ input {
   background-color: lightsteelblue;
 }
 
-.form-personal, .form-experience, .form-education {
+.personal, .address, .first_school, .second_school, .first_job, .second_job {
   display: grid;
   grid-template-columns: auto auto;
 }
@@ -31,4 +31,11 @@ input {
 
 .form-start-col-2 {
   grid-column-start: 2;
+}
+
+.work, .personal, .address {
+  background-color: aliceblue;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border-radius: 4px;
 }

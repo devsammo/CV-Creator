@@ -14,11 +14,104 @@ function App() {
   }
 
   const [name, setName] = React.useState("");
+  const [email, setEmail] = React.useState("");
+  const [phone, setPhone] = React.useState("");
+  const [personalDescription, setPersonalDescription] = React.useState("");
+
+  const [addressStreet, setAddressStreet] = React.useState("");
+  const [addressTown, setAddressTown] = React.useState("");
+  const [addressPostcode, setAddressPostcode] = React.useState("");
+
+  const [firstJobName, setFirstJobName] = React.useState("");
+  const [firstJobTitle, setFirstJobTitle] = React.useState("");
+  const [firstJobStartDate, setFirstJobStartDate] = React.useState();
+  const [firstJobEndate, setFirstJobEndDate] = React.useState();
+  const [secondJobName, setSecondJobName] = React.useState("");
+  const [secondJobTitle, setSecondJobTitle] = React.useState("");
+  const [secondJobStartDate, setSecondJobStartDate] = React.useState();
+  const [secondJobEndDate, setSecondJobEndDate] = React.useState();
+
+  const [firstSchoolName, setFirstSchoolName] = React.useState("");
+  const [firstSchoolQualification, setFirstSchoolQualification] = React.useState("");
+  const [firstSchoolEndDate, setFirstSchoolEndDate] = React.useState();
+  const [secondSchoolName, setSecondSchoolName] = React.useState("");
+  const [secondSchoolQualification, setSecondSchoolQualification] = React.useState("");
+  const [secondSchoolEndDate, setSecondSchoolEndDate] = React.useState();
 
   return (
     <>
-      <Navbar handleEditClick={editOnClick} handleViewClick={viewOnClick}/>
-      { showEdit ? <Cv_form name={name} setName={setName}/> : <Cv_display name={name} /> }
+      <Navbar 
+        handleEditClick={editOnClick} 
+        handleViewClick={viewOnClick}
+      />
+      { showEdit ? 
+        <Cv_form 
+          name={name} 
+          setName={setName}
+          email={email}
+          setEmail={setEmail}
+          phone={phone}
+          setPhone={setPhone}
+          personalDescription={personalDescription}
+          setPersonalDescription={setPersonalDescription}
+          addressStreet={addressStreet}
+          setAddressStreet={setAddressStreet}
+          addressTown={addressTown}
+          setAddressTown={setAddressTown}
+          addressPostcode={addressPostcode}
+          setAddressPostcode={setAddressPostcode}
+          firstJobName={firstJobName}
+          setFirstJobName={setFirstJobName}
+          firstJobTitle={firstJobTitle}
+          setFirstJobTitle={setFirstJobTitle}
+          firstJobStartDate={firstJobStartDate}
+          setFirstJobStartDate={setFirstJobStartDate}
+          firstJobEndate={firstJobEndate}
+          setFirstJobEndDate={setFirstJobEndDate}
+          secondJobName={secondJobName}
+          setSecondJobName={setSecondJobName}
+          secondJobTitle={secondJobTitle}
+          setSecondJobTitle={setSecondJobTitle}
+          secondJobStartDate={secondJobStartDate}
+          setSecondJobStartDate={setSecondJobStartDate}
+          secondJobEndDate={secondJobEndDate}
+          setSecondJobEndDate={setSecondJobEndDate}
+          firstSchoolName = {firstSchoolName}
+          setFirstSchoolName = {setFirstSchoolName}
+          firstSchoolQualification = {firstSchoolQualification}
+          setFirstSchoolQualification = {setFirstSchoolQualification}
+          firstSchoolEndDate = {firstSchoolEndDate}
+          setFirstSchoolEndDate = {setFirstSchoolEndDate}
+          secondSchoolName = {secondSchoolName}
+          setSecondSchoolName = {setSecondSchoolName}
+          secondSchoolQualification = {secondSchoolQualification}
+          setSecondSchoolQualification = {setSecondSchoolQualification}
+          secondSchoolEndDate = {secondSchoolEndDate}
+          setSecondSchoolEndDate = {setSecondSchoolEndDate}
+        /> : 
+        <Cv_display 
+          name={name}
+          email={email}
+          phone={phone}
+          personalDescription={personalDescription}
+          addressStreet={addressStreet}
+          addressTown={addressTown}
+          addressPostcode={addressPostcode}
+          firstJobName={firstJobName}
+          firstJobTitle={firstJobTitle}
+          firstJobStartDate={firstJobStartDate}
+          firstJobEndate={firstJobEndate}
+          secondJobName={secondJobName}
+          secondJobTitle={secondJobTitle}
+          secondJobStartDate={secondJobStartDate}
+          secondJobEndDate={secondJobEndDate}
+          firstSchoolName = {firstSchoolName}
+          firstSchoolQualification = {firstSchoolQualification}
+          firstSchoolEndDate = {firstSchoolEndDate}
+          secondSchoolName = {secondSchoolName}
+          secondSchoolQualification = {secondSchoolQualification}
+          secondSchoolEndDate = {secondSchoolEndDate}
+        /> }
     </>
   )
 }
