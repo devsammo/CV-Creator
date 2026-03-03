@@ -28,8 +28,32 @@ function Cv_form(props) {
           </div>
         </fieldset>
         <fieldset>
+          <legend>Skills</legend>
+          <div class="skills">
+            <p>Enter a few of your skills and describe some experience that you have with them.</p>
+            <div class="skill">
+              <label htmlFor="skill_one_name" class="form-start-col-1">Skill name:</label>
+              <input type="text" name="skill_one_name" class="form-start-col-2" value={props.skill_one_name} onChange={(event) => props.setSkillOneName(event.target.value)}/><br />
+              <label htmlFor="skill_one_description" class="form-start-col-1">How you have used it:</label>
+              <input type="text" name="skill_one_description" class="form-start-col-2" value={props.skill_one_description} onChange={(event) => props.setSkillOneDescription(event.target.value)}/>
+            </div>
+            <div class="skill">
+              <label htmlFor="skill_two_name" class="form-start-col-1">Skill name:</label>
+              <input type="text" name="skill_two_name" class="form-start-col-2" value={props.skill_two_name} onChange={(event) => props.setSkillTwoName(event.target.value)}/><br />
+              <label htmlFor="skill_two_description" class="form-start-col-1">How you have used it:</label>
+              <input type="text" name="skill_two_description" class="form-start-col-2" value={props.skill_two_description} onChange={(event) => props.setSkillTwoDescription(event.target.value)}/>
+            </div>
+            <div class="skill">
+              <label htmlFor="skill_three_name" class="form-start-col-1">Skill name:</label>
+              <input type="text" name="skill_three_name" class="form-start-col-2" value={props.skill_three_name} onChange={(event) => props.setSkillThreeName(event.target.value)}/><br />
+              <label htmlFor="skill_three_description" class="form-start-col-1">How you have used it:</label>
+              <input type="text" name="skill_three_description" class="form-start-col-2" value={props.skill_three_description} onChange={(event) => props.setSkillThreeDescription(event.target.value)}/>
+            </div>
+          </div>
+        </fieldset>
+        <fieldset>
           <div class="form-experience">
-            <legend>Experience:</legend>
+            <legend>Experience</legend>
             <div class="first_job work">
               <label htmlFor="first_work_name" class="form-start-col-1">Workplace name:</label>
               <input type="text" name="first_work_name" id="first_work_name" class="form-start-col-2" value={props.firstJobName} onChange={(event) => props.setFirstJobName(event.target.value)}/><br />
@@ -53,7 +77,7 @@ function Cv_form(props) {
           </div>
         </fieldset>
         <fieldset>
-          <legend>Education:</legend>
+          <legend>Education</legend>
           <div class="education">
             <div class="first_school">
               <label htmlFor="name_of_school_first" class="form-start-col-1">School name:</label>

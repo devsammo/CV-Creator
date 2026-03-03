@@ -31,7 +31,7 @@ input {
   align-items: center;
 }
 
-.personal, .address, .first_school, .second_school, .first_job, .second_job {
+.personal, .address, .first_school, .second_school, .first_job, .second_job, .skill {
   display: grid;
   grid-template-columns: auto auto;
 }
@@ -44,7 +44,7 @@ input {
   grid-column-start: 2;
 }
 
-.work, .personal, .address, .first_school, .second_school {
+.work, .personal, .address, .first_school, .second_school, .skill {
   background-color: aliceblue;
   margin-bottom: 1rem;
   padding: 1rem;

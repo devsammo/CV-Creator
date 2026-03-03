@@ -15,6 +15,7 @@ function Cv_display(props) {
         <p>{props.addressPostcode}</p>
       </div>
       <div class="display_work">
+        <h1>Work Experience</h1>
         <div class="display_work_first">
           <p>{props.firstJobName}</p>
           <p>{props.firstJobTitle}</p>
@@ -29,6 +30,7 @@ function Cv_display(props) {
         </div>
       </div>
       <div class="display_education">
+        <h1>Education</h1>
         <div class="display_education_first">
           <p>{props.firstSchoolName}</p>
           <p>{props.firstSchoolQualification}</p>

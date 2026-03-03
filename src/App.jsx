@@ -15,7 +15,7 @@ function App() {
 
   const [name, setName] = React.useState("");
   const [email, setEmail] = React.useState("");
-  const [phone, setPhone] = React.useState("");
+  const [phone, setPhone] = React.useState();
   const [personalDescription, setPersonalDescription] = React.useState("");
 
   const [addressStreet, setAddressStreet] = React.useState("");
@@ -116,5 +116,10 @@ function App() {
     </>
   )
 }
+
+Cv_display.defaultProps = {
+  name: "Sam W",
+  email: "samtwright@outlook.com"
+};
 
 export default App
