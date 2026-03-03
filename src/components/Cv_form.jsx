@@ -62,7 +62,7 @@ function Cv_form(props) {
               <label htmlFor="school_qualification_name" class="form-start-col-1">Start date:</label>
               <input type="date" name='school_qualification_name' id='school_qualification_name' class="form-start-col-2" value={props.firstSchoolQualification} onChange={(event) => props.setFirstSchoolQualification(event.target.value)}/><br />
               <label htmlFor="school_end_date_first" class="form-start-col-1">End date:</label>
-              <input type="date" name='school_end_date_first' id='school_end_date_first' class="form-start-col-2" value={props.firstSchoolEndDate} onChange={(event) => props.setFirstSchoolEndDate(event.target.value)}/><br />
+              <input type="date" name='school_end_date_first' id='school_end_date_first' class="form-start-col-2" value={props.firstSchoolEndDate} onChange={(event) => props.setFirstSchoolEndDate(event.target.value)}/>
             </div>
             <div class="second_school">
               <label htmlFor="name_of_school_second" class="form-start-col-1">School name:</label>
@@ -74,7 +74,9 @@ function Cv_form(props) {
             </div>
           </div>
         </fieldset>
+        
       </form>
+      <button onClick={props.handleViewClick}>View CV</button>
     </div>
     
   )

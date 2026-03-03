@@ -88,6 +88,7 @@ function App() {
           setSecondSchoolQualification = {setSecondSchoolQualification}
           secondSchoolEndDate = {secondSchoolEndDate}
           setSecondSchoolEndDate = {setSecondSchoolEndDate}
+          handleViewClick = {viewOnClick}
         /> : 
         <Cv_display 
           name={name}

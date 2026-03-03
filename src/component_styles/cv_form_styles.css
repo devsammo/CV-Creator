@@ -18,6 +18,7 @@ input {
   border: 1px solid black;
   border-radius: 6px;
   background-color: lightsteelblue;
+  min-width: min-content;
 }
 
 .personal, .address, .first_school, .second_school, .first_job, .second_job {
@@ -33,7 +34,7 @@ input {
   grid-column-start: 2;
 }
 
-.work, .personal, .address {
+.work, .personal, .address, .first_school, .second_school {
   background-color: aliceblue;
   margin-bottom: 1rem;
   padding: 1rem;
