@@ -50,7 +50,6 @@ function Cv_form(props) {
               <label htmlFor="second_job_end_date" class="form-start-col-1">Work end date:</label>
               <input type="date" name='second_job_end_date' id='second_job_end_date' class="form-start-col-2" value={props.secondJobEndDate} onChange={(event) => props.setSecondJobEndDate(event.target.value)}/>
             </div>
-            
           </div>
         </fieldset>
         <fieldset>
@@ -74,11 +73,9 @@ function Cv_form(props) {
             </div>
           </div>
         </fieldset>
-        
       </form>
-      <button onClick={props.handleViewClick}>View CV</button>
+      <button class="form-button pointer" onClick={props.handleViewClick}>View CV</button>
     </div>
-    
   )
 }
 
