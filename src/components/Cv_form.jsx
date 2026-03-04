@@ -6,6 +6,7 @@ function Cv_form(props) {
       <form action="">
         <fieldset>
           <legend>Personal</legend>
+          <p>Let people know who you are and how to contact you.</p>
           <div class="form-personal">
             <div class="personal">
               <label htmlFor="name">Name:</label>
@@ -29,8 +30,8 @@ function Cv_form(props) {
         </fieldset>
         <fieldset>
           <legend>Skills</legend>
+          <p>Enter a few of your skills and describe some experience that you have with them.</p>
           <div class="skills">
-            <p>Enter a few of your skills and describe some experience that you have with them.</p>
             <div class="skill">
               <label htmlFor="skill_one_name" class="form-start-col-1">Skill name:</label>
               <input type="text" name="skill_one_name" class="form-start-col-2" value={props.skill_one_name} onChange={(event) => props.setSkillOneName(event.target.value)}/><br />
@@ -54,6 +55,7 @@ function Cv_form(props) {
         <fieldset>
           <div class="form-experience">
             <legend>Experience</legend>
+            <p>Write a little about where you have previously worked.</p>
             <div class="first_job work">
               <label htmlFor="first_work_name" class="form-start-col-1">Workplace name:</label>
               <input type="text" name="first_work_name" id="first_work_name" class="form-start-col-2" value={props.firstJobName} onChange={(event) => props.setFirstJobName(event.target.value)}/><br />
@@ -78,6 +80,7 @@ function Cv_form(props) {
         </fieldset>
         <fieldset>
           <legend>Education</legend>
+          <p>Lastly, enter some information about where you went to school.</p>
           <div class="education">
             <div class="first_school">
               <label htmlFor="name_of_school_first" class="form-start-col-1">School name:</label>
