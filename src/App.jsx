@@ -18,9 +18,10 @@ function App() {
   const [phone, setPhone] = React.useState();
   const [personalDescription, setPersonalDescription] = React.useState("");
 
-  const [addressStreet, setAddressStreet] = React.useState("");
+
   const [addressTown, setAddressTown] = React.useState("");
-  const [addressPostcode, setAddressPostcode] = React.useState("");
+  const [addressCounty, setAddressCounty] = React.useState("");
+  const [addressCountry, setAddressCountry] = React.useState("");
 
   const [firstJobName, setFirstJobName] = React.useState("");
   const [firstJobTitle, setFirstJobTitle] = React.useState("");
@@ -54,12 +55,12 @@ function App() {
           setPhone={setPhone}
           personalDescription={personalDescription}
           setPersonalDescription={setPersonalDescription}
-          addressStreet={addressStreet}
-          setAddressStreet={setAddressStreet}
           addressTown={addressTown}
           setAddressTown={setAddressTown}
-          addressPostcode={addressPostcode}
-          setAddressPostcode={setAddressPostcode}
+          addressCounty={addressCounty}
+          setAddressCounty={setAddressCounty}
+          addressCountry={addressCountry}
+          setAddressCountry={setAddressCountry}
           firstJobName={firstJobName}
           setFirstJobName={setFirstJobName}
           firstJobTitle={firstJobTitle}
@@ -95,9 +96,9 @@ function App() {
           email={email}
           phone={phone}
           personalDescription={personalDescription}
-          addressStreet={addressStreet}
           addressTown={addressTown}
-          addressPostcode={addressPostcode}
+          addressCounty={addressCounty}
+          addressCountry={addressCountry}
           firstJobName={firstJobName}
           firstJobTitle={firstJobTitle}
           firstJobStartDate={firstJobStartDate}

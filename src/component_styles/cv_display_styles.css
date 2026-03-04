@@ -2,4 +2,44 @@
   margin: 5vw 20vh;
   border: 1px solid black;
   background-color: white;
+  padding: 0 8vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  background-color: rgba(172, 225, 243, 0.596);
+  margin: 0;
+  font-weight: lighter;
+  font-size: 1.6rem;
+  min-width: 100%;
+  text-align: center;
+}
+
+p {
+  font-size: 0.8rem;
+  margin: 0 0.5vw;
+}
+
+.header {
+  display: flex;
+  margin: 2vh 0vh 1vh 0vh;
+}
+
+
+.display-contact {
+  display: flex;
+}
+
+.display-personal-info {
+  display: flex;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.width-100 {
+  min-width: 100%;
 }

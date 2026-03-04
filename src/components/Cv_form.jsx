@@ -19,12 +19,12 @@ function Cv_form(props) {
               <input type="text" name='personal_description' id='personal_description' class="form-start-col-2" value={props.personalDescritpion} onChange={(event) => props.setPersonalDescription(event.target.value)}/>
             </div>
             <div class="address">
-              <label htmlFor="address_street" class="form-start-col-1">First line of your address:</label>
-              <input type="text" id="address_street" name="address_street" class="form-start-col-2" value={props.addressStreet} onChange={(event) => props.setAddressStreet(event.target.value)}/><br />
               <label htmlFor="address_town" class="form-start-col-1">Town:</label>
               <input type="text" id="address_town" name="address_town" class="form-start-col-2" value={props.addressTown} onChange={(event) => props.setAddressTown(event.target.value)}/><br />
-              <label htmlFor="address_postcode" class="form-start-col-1">Postcode:</label>
-              <input type="text" id="address_postcode" name="address_postcode" class="form-start-col-2" value={props.addressPostcode} onChange={(event) => props.setAddressPostcode(event.target.value)}/>
+              <label htmlFor="address_county" class="form-start-col-1">County:</label>
+              <input type="text" id="address_county" name="address_county" class="form-start-col-2" value={props.addressCounty} onChange={(event) => props.setAddressCounty(event.target.value)}/><br />
+              <label htmlFor="address_country" class="form-start-col-1">Country:</label>
+              <input type="text" id="address_country" name="address_country" class="form-start-col-2" value={props.addressCountry} onChange={(event) => props.setAddressCountry(event.target.value)}/>
             </div>
           </div>
         </fieldset>
