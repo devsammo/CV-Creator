@@ -23,6 +23,13 @@ function App() {
   const [addressCounty, setAddressCounty] = React.useState("");
   const [addressCountry, setAddressCountry] = React.useState("");
 
+  const [skillOneName, setSkillOneName] = React.useState("");
+  const [skillOneDesc, setSkillOneDesc] = React.useState("");
+  const [skillTwoName, setSkillTwoName] = React.useState("");
+  const [skillTwoDesc, setSkillTwoDesc] = React.useState("");
+  const [skillThreeName, setSkillThreeName] = React.useState("");
+  const [skillThreeDesc, setSkillThreeDesc] = React.useState("");
+
   const [firstJobName, setFirstJobName] = React.useState("");
   const [firstJobTitle, setFirstJobTitle] = React.useState("");
   const [firstJobStartDate, setFirstJobStartDate] = React.useState();
@@ -55,6 +62,18 @@ function App() {
           setPhone={setPhone}
           personalDescription={personalDescription}
           setPersonalDescription={setPersonalDescription}
+          skillOneName={skillOneName}
+          setSkillOneName={setSkillOneName}
+          skillOneDesc={skillOneDesc}
+          setSkillOneDesc={setSkillOneDesc}
+          skillTwoName={skillTwoName}
+          setSkillTwoName={setSkillTwoName}
+          skillTwoDesc={skillTwoDesc}
+          setSkillTwoDesc={setSkillTwoDesc}
+          skillThreeName={skillThreeName}
+          setSkillThreeName={setSkillThreeName}
+          skillThreeDesc={skillThreeDesc}
+          setSkillThreeDesc={setSkillThreeDesc}
           addressTown={addressTown}
           setAddressTown={setAddressTown}
           addressCounty={addressCounty}
@@ -95,10 +114,16 @@ function App() {
           name={name}
           email={email}
           phone={phone}
-          personalDescription={personalDescription}
           addressTown={addressTown}
           addressCounty={addressCounty}
           addressCountry={addressCountry}
+          personalDescription={personalDescription}
+          skillOneName={skillOneName}
+          skillOneDesc={skillOneDesc}
+          skillTwoName={skillTwoName}
+          skillTwoDesc={skillTwoDesc}
+          skillThreeName={skillThreeName}
+          skillThreeDesc={skillThreeDesc}
           firstJobName={firstJobName}
           firstJobTitle={firstJobTitle}
           firstJobStartDate={firstJobStartDate}

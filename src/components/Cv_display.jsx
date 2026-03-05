@@ -25,8 +25,19 @@ function Cv_display(props) {
         <div class="header">
           <h1>Skills</h1>
         </div>
+        <div class="skill">
+          <p><span class="bold">{props.skillOneName}</span></p>
+          <p>{props.skillOneDesc}</p>
+        </div>
+        <div class="skill">
+          <p><span class="bold">{props.skillTwoName}</span></p>
+          <p>{props.skillTwoDesc}</p>
+        </div>
+        <div class="skill">
+          <p><span class="bold">{props.skillThreeName}</span></p>
+          <p>{props.skillThreeDesc}</p>
+        </div>
       </div>
-      
       <div class="display_work width-100">
         <div class="header">
           <h1>Work Experience</h1>

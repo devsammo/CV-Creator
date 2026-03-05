@@ -34,21 +34,21 @@ function Cv_form(props) {
           <div class="skills">
             <div class="skill">
               <label htmlFor="skill_one_name" class="form-start-col-1">Skill name:</label>
-              <input type="text" name="skill_one_name" class="form-start-col-2" value={props.skill_one_name} onChange={(event) => props.setSkillOneName(event.target.value)}/><br />
+              <input type="text" name="skill_one_name" class="form-start-col-2" value={props.skillOneName} onChange={(event) => props.setSkillOneName(event.target.value)}/><br />
               <label htmlFor="skill_one_description" class="form-start-col-1">How you have used it:</label>
-              <input type="text" name="skill_one_description" class="form-start-col-2" value={props.skill_one_description} onChange={(event) => props.setSkillOneDescription(event.target.value)}/>
+              <input type="text" name="skill_one_description" class="form-start-col-2" value={props.skillOneDesc} onChange={(event) => props.setSkillOneDesc(event.target.value)}/>
             </div>
             <div class="skill">
               <label htmlFor="skill_two_name" class="form-start-col-1">Skill name:</label>
-              <input type="text" name="skill_two_name" class="form-start-col-2" value={props.skill_two_name} onChange={(event) => props.setSkillTwoName(event.target.value)}/><br />
+              <input type="text" name="skill_two_name" class="form-start-col-2" value={props.skillTwoName} onChange={(event) => props.setSkillTwoName(event.target.value)}/><br />
               <label htmlFor="skill_two_description" class="form-start-col-1">How you have used it:</label>
-              <input type="text" name="skill_two_description" class="form-start-col-2" value={props.skill_two_description} onChange={(event) => props.setSkillTwoDescription(event.target.value)}/>
+              <input type="text" name="skill_two_description" class="form-start-col-2" value={props.skillTwoDesc} onChange={(event) => props.setSkillTwoDesc(event.target.value)}/>
             </div>
             <div class="skill">
               <label htmlFor="skill_three_name" class="form-start-col-1">Skill name:</label>
-              <input type="text" name="skill_three_name" class="form-start-col-2" value={props.skill_three_name} onChange={(event) => props.setSkillThreeName(event.target.value)}/><br />
+              <input type="text" name="skill_three_name" class="form-start-col-2" value={props.skillThreeName} onChange={(event) => props.setSkillThreeName(event.target.value)}/><br />
               <label htmlFor="skill_three_description" class="form-start-col-1">How you have used it:</label>
-              <input type="text" name="skill_three_description" class="form-start-col-2" value={props.skill_three_description} onChange={(event) => props.setSkillThreeDescription(event.target.value)}/>
+              <input type="text" name="skill_three_description" class="form-start-col-2" value={props.skillThreeDesc} onChange={(event) => props.setSkillThreeDesc(event.target.value)}/>
             </div>
           </div>
         </fieldset>
