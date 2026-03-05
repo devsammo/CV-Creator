@@ -16,7 +16,7 @@ function App() {
   const [name, setName] = React.useState("");
   const [email, setEmail] = React.useState("");
   const [phone, setPhone] = React.useState();
-  const [personalDescription, setPersonalDescription] = React.useState("");
+  const [personalDesc, setPersonalDesc] = React.useState("");
 
 
   const [addressTown, setAddressTown] = React.useState("");
@@ -33,7 +33,7 @@ function App() {
   const [firstJobName, setFirstJobName] = React.useState("");
   const [firstJobTitle, setFirstJobTitle] = React.useState("");
   const [firstJobStartDate, setFirstJobStartDate] = React.useState();
-  const [firstJobEndate, setFirstJobEndDate] = React.useState();
+  const [firstJobEndDate, setFirstJobEndDate] = React.useState();
   const [secondJobName, setSecondJobName] = React.useState("");
   const [secondJobTitle, setSecondJobTitle] = React.useState("");
   const [secondJobStartDate, setSecondJobStartDate] = React.useState();
@@ -60,8 +60,8 @@ function App() {
           setEmail={setEmail}
           phone={phone}
           setPhone={setPhone}
-          personalDescription={personalDescription}
-          setPersonalDescription={setPersonalDescription}
+          personalDesc={personalDesc}
+          setPersonalDesc={setPersonalDesc}
           skillOneName={skillOneName}
           setSkillOneName={setSkillOneName}
           skillOneDesc={skillOneDesc}
@@ -86,7 +86,7 @@ function App() {
           setFirstJobTitle={setFirstJobTitle}
           firstJobStartDate={firstJobStartDate}
           setFirstJobStartDate={setFirstJobStartDate}
-          firstJobEndate={firstJobEndate}
+          firstJobEndDate={firstJobEndDate}
           setFirstJobEndDate={setFirstJobEndDate}
           secondJobName={secondJobName}
           setSecondJobName={setSecondJobName}
@@ -117,7 +117,7 @@ function App() {
           addressTown={addressTown}
           addressCounty={addressCounty}
           addressCountry={addressCountry}
-          personalDescription={personalDescription}
+          personalDesc={personalDesc}
           skillOneName={skillOneName}
           skillOneDesc={skillOneDesc}
           skillTwoName={skillTwoName}
@@ -127,7 +127,7 @@ function App() {
           firstJobName={firstJobName}
           firstJobTitle={firstJobTitle}
           firstJobStartDate={firstJobStartDate}
-          firstJobEndate={firstJobEndate}
+          firstJobEndDate={firstJobEndDate}
           secondJobName={secondJobName}
           secondJobTitle={secondJobTitle}
           secondJobStartDate={secondJobStartDate}
