@@ -52,11 +52,12 @@ p > span, p.header-text {
   min-width: 100%;
 }
 
-.skill, .display-work {
+.skill, .display-work, .school {
   display: flex;
   flex-direction: column;
   gap: 1vh;
   background-color: white;
+  padding: 16px;
 }
 
 .personal-desc > p{

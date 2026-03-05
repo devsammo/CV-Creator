@@ -85,16 +85,16 @@ function Cv_form(props) {
             <div class="first_school">
               <label htmlFor="name_of_school_first" class="form-start-col-1">School name:</label>
               <input type="text" name='name_of_school_first' id='name_of_school_first' class="form-start-col-2" value={props.firstSchoolName} onChange={(event) => props.setFirstSchoolName(event.target.value)}/><br />
-              <label htmlFor="school_qualification_name" class="form-start-col-1">Start date:</label>
-              <input type="date" name='school_qualification_name' id='school_qualification_name' class="form-start-col-2" value={props.firstSchoolQualification} onChange={(event) => props.setFirstSchoolQualification(event.target.value)}/><br />
+              <label htmlFor="school_qualification_name" class="form-start-col-1">Qualification:</label>
+              <input type="text" name='school_qualification_name' id='school_qualification_name' class="form-start-col-2" value={props.firstSchoolQualification} onChange={(event) => props.setFirstSchoolQualification(event.target.value)}/><br />
               <label htmlFor="school_end_date_first" class="form-start-col-1">End date:</label>
               <input type="date" name='school_end_date_first' id='school_end_date_first' class="form-start-col-2" value={props.firstSchoolEndDate} onChange={(event) => props.setFirstSchoolEndDate(event.target.value)}/>
             </div>
             <div class="second_school">
               <label htmlFor="name_of_school_second" class="form-start-col-1">School name:</label>
               <input type="text" name='name_of_school_second' id='name_of_school_second' class="form-start-col-2" value={props.secondSchoolName} onChange={(event) => props.setSecondSchoolName(event.target.value)}/><br />
-              <label htmlFor="school_start_date_second" class="form-start-col-1">Start date:</label>
-              <input type="date" name='school_start_date_second' id='school_start_date_second' class="form-start-col-2" value={props.secondSchoolQualification} onChange={(event) => props.setSecondSchoolQualification(event.target.value)}/><br />
+              <label htmlFor="school_start_date_second" class="form-start-col-1">Qualification:</label>
+              <input type="text" name='school_start_date_second' id='school_start_date_second' class="form-start-col-2" value={props.secondSchoolQualification} onChange={(event) => props.setSecondSchoolQualification(event.target.value)}/><br />
               <label htmlFor="school_end_date_second" class="form-start-col-1">End date:</label>
               <input type="date" name='school_end_date_second' id='school_end_date_second' class="form-start-col-2" value={props.secondSchoolEndDate} onChange={(event) => props.setSecondSchoolEndDate(event.target.value)}/>
             </div>

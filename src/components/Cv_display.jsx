@@ -55,19 +55,19 @@ function Cv_display(props) {
           <p>End: {props.secondJobEndDate}</p>
         </div>
       </div>
-      <div class="display_education width-100">
+      <div class="width-100 margin-bottom">
         <div class="header width-100">
           <h1>Education</h1>
         </div>
-        <div class="display_education_first">
-          <p>{props.firstSchoolName}</p>
+        <div class="school margin-bottom">
+          <p><span className="bold title">{props.firstSchoolName}</span></p>
           <p>{props.firstSchoolQualification}</p>
-          <p>{props.firstSchoolEndDate}</p>
+          <p>Leaving date: {props.firstSchoolEndDate}</p>
         </div>
-        <div class="display_education_second">
-          <p>{props.secondSchoolName}</p>
+        <div class="school">
+          <p><span className="bold title">{props.secondSchoolName}</span></p>
           <p>{props.secondSchoolQualification}</p>
-          <p>{props.secondSchoolEndDate}</p>
+          <p>Leaving date: {props.secondSchoolEndDate}</p>
         </div>
       </div>
     </div>
