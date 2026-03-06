@@ -45,13 +45,13 @@ function Cv_display(props) {
         <div class="display-work margin-bottom">
           <p><span className="bold title">{props.firstJobName}</span></p>
           <p>{props.firstJobTitle}</p>
-          <p>Start: {props.firstJobStartDate}</p>
+          <p>Start date: {props.firstJobStartDate} | Leaving date: {props.firstJobEndDate}</p>
           <p>End: {props.firstJobEndDate}</p>
         </div>
         <div class="display-work">
           <p><span className="bold title">{props.secondJobName}</span></p>
           <p>{props.secondJobTitle}</p>
-          <p>Start: {props.secondJobStartDate}</p>
+          <p>Start date: {props.secondJobStartDate} | Leaving date: {props.secondJobEndDate}</p>
           <p>End: {props.secondJobEndDate}</p>
         </div>
       </div>

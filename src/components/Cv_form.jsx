@@ -59,7 +59,7 @@ function Cv_form(props) {
             <div class="first_job work">
               <label htmlFor="first_work_name" class="form-start-col-1">Workplace name:</label>
               <input type="text" name="first_work_name" id="first_work_name" class="form-start-col-2" value={props.firstJobName} onChange={(event) => props.setFirstJobName(event.target.value)}/><br />
-              <label htmlFor="first_job_title" class="form-start-col-1">Job title:</label>
+              <label htmlFor="first_job_title" class="form-start-col-1">Workplace title:</label>
               <input type="text" name='first_job_title' id='first_job_title' class="form-start-col-2" value={props.firstJobTitle} onChange={(event) => props.setFirstJobTitle(event.target.value)}/><br />
               <label htmlFor="first_job_start_date" class="form-start-col-1">Work start date:</label>
               <input type="date" name='first_job_start_date' id='first_job_start_date' class="form-start-col-2" value={props.firstJobStartDate} onChange={(event) => props.setFirstJobStartDate(event.target.value)}/><br />
@@ -69,7 +69,7 @@ function Cv_form(props) {
             <div class="second_job work">
               <label htmlFor="second_work_name" class="form-start-col-1">Workplace name:</label>
               <input type="text" name="second_work_name" id="second_work_name" class="form-start-col-2" value={props.secondJobName} onChange={(event) => props.setSecondJobName(event.target.value)}/><br />
-              <label htmlFor="second_job_title" class="form-start-col-1">Job title:</label>
+              <label htmlFor="second_job_title" class="form-start-col-1">Workplace title:</label>
               <input type="text" name='job_title' id='second_job_title' class="form-start-col-2" value={props.secondJobTitle} onChange={(event) => props.setSecondJobTitle(event.target.value)}/><br />
               <label htmlFor="second_job_start_date" class="form-start-col-1">Work start date:</label>
               <input type="date" name='job_start_date' id='second_job_start_date' class="form-start-col-2" value={props.secondJobStartDate} onChange={(event) => props.setSecondJobStartDate(event.target.value)}/><br />
